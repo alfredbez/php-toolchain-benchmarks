@@ -1,0 +1,242 @@
+{
+  "generated": "2026-11-22 12:02:24",
+  "kinds": {
+    "Formatters": [
+      "Formatter"
+    ],
+    "Linters": [
+      "Linter"
+    ],
+    "Analyzers": [
+      "Cold",
+      "Hot"
+    ]
+  },
+  "projects": {
+    "wordpress": {
+      "Formatter": [
+        {
+          "tool": "Mago Fmt 1.61.0",
+          "mean": 0.705851151,
+          "stddev": 0.001132144,
+          "min": 0.704723608,
+          "max": 0.707399358,
+          "memory_mb": 432.7,
+          "relative": 1.0,
+          "timed_out": false
+        },
+        {
+          "tool": "Pretty PHP v0.4.95",
+          "mean": 31.459302322,
+          "stddev": 0.789535098,
+          "min": 30.803936269,
+          "max": 32.56987743,
+          "memory_mb": 204.6,
+          "relative": 44.6,
+          "timed_out": false
+        }
+      ],
+      "Linter": [
+        {
+          "tool": "Mago Lint 1.61.0",
+          "mean": 0.637423079,
+          "stddev": 0.021779955,
+          "min": 0.606621571,
+          "max": 0.652828422,
+          "memory_mb": 492.6,
+          "relative": 1.0,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPCS 4.0.4",
+          "mean": 40.605951073,
+          "stddev": 0.108305407,
+          "min": 40.505641276,
+          "max": 40.75634843,
+          "memory_mb": 1936.9,
+          "relative": 63.7,
+          "timed_out": false
+        },
+        {
+          "tool": "PHP-CS-Fixer v3.95.32",
+          "mean": 119.258547525,
+          "stddev": 0.383796379,
+          "min": 118.798689219,
+          "max": 119.738170981,
+          "memory_mb": 451.5,
+          "relative": 187.1,
+          "timed_out": false
+        }
+      ],
+      "Cold": [
+        {
+          "tool": "Psalm 7.15.0",
+          "mean": 0.050293395,
+          "stddev": 2.1473e-05,
+          "min": 0.050275313,
+          "max": 0.050323566,
+          "memory_mb": 63.6,
+          "relative": 1.0,
+          "timed_out": false
+        },
+        {
+          "tool": "Mago 1.61.0",
+          "mean": 3.068931352,
+          "stddev": 0.004008642,
+          "min": 3.064929458,
+          "max": 3.07440972,
+          "memory_mb": 752.2,
+          "relative": 61.0,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPStan 2.3.7",
+          "mean": 58.491729946,
+          "stddev": 0.235134451,
+          "min": 58.270916667,
+          "max": 58.817458292,
+          "memory_mb": 3113.4,
+          "relative": 1163.0,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPStan 2.3.x@189f230",
+          "mean": 58.679257482,
+          "stddev": 0.370331153,
+          "min": 58.158192834,
+          "max": 58.985467688,
+          "memory_mb": 3147.5,
+          "relative": 1166.7,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPStan bleedingEdge 2.3.7",
+          "mean": 61.058442848,
+          "stddev": 0.076284699,
+          "min": 60.96403601,
+          "max": 61.15086291,
+          "memory_mb": 3228.3,
+          "relative": 1214.0,
+          "timed_out": false
+        },
+        {
+          "tool": "Phan 6.0.11",
+          "mean": 89.280794748,
+          "stddev": 0.136908489,
+          "min": 89.165359744,
+          "max": 89.473130123,
+          "memory_mb": 4733.4,
+          "relative": 1775.2,
+          "timed_out": false
+        }
+      ],
+      "Hot": [
+        {
+          "tool": "Psalm 7.15.0",
+          "mean": 0.067215999,
+          "stddev": 0.023625798,
+          "min": 0.050422458,
+          "max": 0.100627771,
+          "memory_mb": 63.3,
+          "relative": 1.0,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPStan bleedingEdge 2.3.7",
+          "mean": 2.207340304,
+          "stddev": 0.040842103,
+          "min": 2.157589778,
+          "max": 2.257627769,
+          "memory_mb": 487.3,
+          "relative": 32.8,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPStan 2.3.x@189f230",
+          "mean": 2.274074744,
+          "stddev": 0.023636647,
+          "min": 2.256621402,
+          "max": 2.307490933,
+          "memory_mb": 490.5,
+          "relative": 33.8,
+          "timed_out": false
+        },
+        {
+          "tool": "PHPStan 2.3.7",
+          "mean": 2.274277205,
+          "stddev": 0.023989216,
+          "min": 2.2571946,
+          "max": 2.308202798,
+          "memory_mb": 489.7,
+          "relative": 33.8,
+          "timed_out": false
+        },
+        {
+          "tool": "Phan 6.0.11",
+          "mean": 88.069534191,
+          "stddev": 0.344946967,
+          "min": 87.776917153,
+          "max": 88.553872395,
+          "memory_mb": 4733.1,
+          "relative": 1310.2,
+          "timed_out": false
+        }
+      ]
+    }
+  },
+  "environment": {
+    "runner": "GitHub Actions 1000001900",
+    "image": "ubuntu24",
+    "image_version": "20261116.133.1",
+    "machine": "x86_64",
+    "kernel": "7.0.0-1014-aws",
+    "php": "8.5.13",
+    "project_commit": "cb7c390e06c58be30c35802bf975c064e3ec8833",
+    "suite_commit": "e2e0c88e46f391c28b19f574db1b3f7af9c3fb3e",
+    "workflow_run": "45016749308",
+    "timing_runs": 3,
+    "memory_runs": 1,
+    "versions": [
+      [
+        "mago",
+        "carthage-software/mago",
+        "1.61.0"
+      ],
+      [
+        "pretty-php",
+        "lkrms/pretty-php",
+        "v0.4.95"
+      ],
+      [
+        "php-cs-fixer",
+        "php-cs-fixer/shim",
+        "v3.95.32"
+      ],
+      [
+        "phpcs",
+        "squizlabs/php_codesniffer",
+        "4.0.4"
+      ],
+      [
+        "phpstan",
+        "phpstan/phpstan",
+        "2.3.7"
+      ],
+      [
+        "phpstan-next",
+        "phpstan/phpstan",
+        "2.3.x-dev#189f230c6fd1253662dcf123862f8496664ab796"
+      ],
+      [
+        "psalm",
+        "vimeo/psalm",
+        "7.15.0"
+      ],
+      [
+        "phan",
+        "phan/phan",
+        "6.0.11"
+      ]
+    ]
+  }
+}
